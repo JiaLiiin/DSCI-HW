@@ -1,0 +1,5 @@
+Model,Split,Precision,Recall,AUC,F1
+ResNet50,Train,0.816303,0.807287,nan,0.810801
+ResNet50,Validation,0.285714,0.280395,nan,0.283029
+ResNet50,Test,0.931648,0.928630,0.994848,0.928060
+
