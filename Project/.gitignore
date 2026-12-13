@@ -1,3 +1,4 @@
 seg_test
 seg_train
 output/*.h5
+dataset.zip
